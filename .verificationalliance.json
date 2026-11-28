@@ -1,0 +1,9 @@
+{"version": 1, "project": "proofs-yata",
+ "modules": ["YoctoSpec"],
+ "claims": [
+  {"says": "Any two legal YATA sequences in which items with equal ids are equal order their common items the same way.", "theorem": "YoctoSpec.stable", "about": "model"},
+  {"says": "In any reachable run of the unit-level YATA network model, two replicas that integrated the same items and hold the same deletions are in the same document state.", "theorem": "YoctoSpec.sec_doc", "about": "model"},
+  {"says": "After any block-level run of the model (causal struct integration, deletes, splits, merges, content GC), two replicas holding the same clocks and deletions stand for the same document.", "theorem": "YoctoSpec.bsec", "about": "model"},
+  {"says": "In any block-level run of the model, two replicas with the same clocks and deletions whose live blocks carry the same character for each clock show the same visible text.", "theorem": "YoctoSpec.bsec_visible", "about": "model"},
+  {"says": "Draining the pending queue with any fuel integrates a sequence of queued structs, each ready in the store reached so far, and leaves the rest of the queue pending.", "theorem": "YoctoSpec.drain_spec", "about": "model"}
+ ]}
